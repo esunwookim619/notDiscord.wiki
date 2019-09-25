@@ -7,7 +7,6 @@
 
 3. User home page (10/04/2019, 2 days)
 * Home page contains a navigation bar to see the User's friends, game library, etc.
-* Users can add friends, buy games, etc.
 
 4. Servers (10/06/2019, 2 days)
 * Users can create a server or join a server
