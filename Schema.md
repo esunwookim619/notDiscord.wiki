@@ -20,7 +20,7 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
 | admin_id    	| integer   	| not null, foreign key 	|
-| server_name 	| string    	| not null,             	|
+| server_name 	| string    	| not null              	|
 | created_at  	| datetime  	| not null              	|
 | updated_at  	| datetime  	| not null              	|
 
