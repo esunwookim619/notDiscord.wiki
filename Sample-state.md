@@ -21,72 +21,82 @@
     servers: {
       1: {
         id: 1,
-        admin_id: 1,
-        server_name: "AppAcademy",
+        adminId: 1,
+        serverName: "AppAcademy",
+        channelIds: [1, 2],
+        memberIds: [2, 3],
       },
       2: {
         id: 2, 
-        admin_id: 2,
-        server_name: "da_league_server",
+        adminId: 2,
+        serverName: "da_league_server",
+        channelIds: [3],
+        memberIds: [],
       },
       3: {
         id: 3,
-        admin_id: 3,
-        server_name: "no_noobz_allowed",
+        adminId: 3,
+        serverName: "no_noobz_allowed",
+        channelIds: [4],
+        memberIds: [],
       }
     },
     serverMemberships: {
       1: {
         id: 1,
-        server_id: 1,
-        member_id: 2,
+        serverId: 1,
+        memberId: 2,
       },
       2: {
         id: 2,
-        server_id: 1,
-        member_id: 3,
+        serverId: 1,
+        memberId: 3,
       }
     },
     channels: {
       1: {
         id: 1,
-        channel_name: "#general",
-        server_id: 1,
+        channelName: "#general",
+        serverId: 1,
+        messageIds: [1, 2, 3],
       },
       2: {
         id: 2,
-        channel_name: "#bootcamp",
-        server_id: 1,
+        channelName: "#bootcamp",
+        serverId: 1,
+        messageIds: [],
       },
       3: {
         id: 3,
-        channel_name: "#general",
-        server_id: 2,
+        channelName: "#general",
+        serverId: 2,
+        messageIds: [],
       },
       4: {
         id: 3,
-        channel_name: "#general",
-        server_id: 3,
+        channelName: "#general",
+        serverId: 3,
+        messageIds: [],
       }
     },
     messages: {
       1: {
         id: 1,
         body: "hi",
-        channel_id: 1,
-        author_id: 1,
+        channelId: 1,
+        authorId: 1,
       },
       2: {
         id: 2,
         body: "hi again",
-        channel_id: 1,
-        author_id: 1,
+        channelId: 1,
+        authorId: 1,
       },
       3: {
         id: 3,
         body: "bye",
-        channel_id: 1,
-        author_id: 1,
+        channelId: 1,
+        authorId: 1,
       }
     }
   }
