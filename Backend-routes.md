@@ -21,4 +21,4 @@
 * DELETE /api/channels/:id - deletes a channel
 
 **messages**
-*POST /api/channel/:id/messages - posts a message
+* POST /api/channel/:id/messages - posts a message
