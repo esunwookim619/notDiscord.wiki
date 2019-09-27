@@ -4,6 +4,7 @@
 **API Endpoints**
 **users**
 * GET /api/users - returns the user homepage
+* SHOW /api/users/:id - shows the user homepage
 * POST /api/users - sign up
 
 **session**
