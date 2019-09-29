@@ -9,3 +9,4 @@ Welcome to the notDiscord wiki!
 [Frontend Routes and Components](https://github.com/esunwookim619/notDiscord/wiki/Frontend-routes)
 
 [Backend Routes](https://github.com/esunwookim619/notDiscord/wiki/Backend-routes)
+
