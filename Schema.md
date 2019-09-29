@@ -51,6 +51,7 @@
 | updated_at   	| datetime  	| not null              	|
 
 * server_id references servers
+* Private Channels?
 
 **Messages**
 
@@ -65,5 +66,21 @@
 
 * channel_id references channels
 * author_id references users
+
+**DMs**
+
+| column     	| data type 	| details               	|
+|------------	|-----------	|-----------------------	|
+| id         	| integer   	| not null, primary key 	|
+| body       	| string    	| not null              	|
+| receiver_id 	| integer   	| not null, foreign key 	|
+| author_id  	| integer   	| not null, foreign key 	|
+| created_at 	| datetime  	| not null              	|
+| updated_at 	| datetime  	| not null              	|
+
+* receiver_id references users
+* author_id references users
+
+
 
 
