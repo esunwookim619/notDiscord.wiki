@@ -103,6 +103,7 @@
   errors: {
     login: ["Cannot use that username", "Password is too short", "Invalid credentials"]
   },
-  session: { currentUserId: 1}
+  session: { currentUserId: 1},
+  ui: {  whats goes in here?    }
 }
 ```
