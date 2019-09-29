@@ -67,7 +67,7 @@
 * channel_id references channels
 * author_id references users
 
-**DMs**
+**direct_messages**
 
 | column     	| data type 	| details               	|
 |------------	|-----------	|-----------------------	|
