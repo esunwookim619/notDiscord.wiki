@@ -6,16 +6,19 @@
         id: 1,
         username: "noob_slayer",  
         messageIds: [1, 2, 3],
+        server_memberships: [],
       },
       2: {
         id: 2,
         username: "best_league_player",
         messageIds: [],
+        server_memberships: [1],
       },
       3: {
         id: 3,
         username: "best_ziggs_na",
         messageIds: [],
+        server_memberships: [1],
       }
     },
     servers: {
@@ -39,18 +42,6 @@
         serverName: "no_noobz_allowed",
         channelIds: [4],
         memberIds: [],
-      }
-    },
-    serverMemberships: {
-      1: {
-        id: 1,
-        serverId: 1,
-        memberId: 2,
-      },
-      2: {
-        id: 2,
-        serverId: 1,
-        memberId: 3,
       }
     },
     channels: {
@@ -104,6 +95,6 @@
     login: ["Cannot use that username", "Password is too short", "Invalid credentials"]
   },
   session: { currentUserId: 1},
-  ui: {  whats goes in here?    }
+  ui: { modal: null, loading: false }
 }
 ```
