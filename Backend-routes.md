@@ -17,14 +17,14 @@
 * DELETE /api/servers/:id - deletes a server
 
 **channels**
-* GET /api/channels - returns channels for a server - should this be nested under servers?
-* POST /api/channels - creates a channel - should this be nested under servers?
+* GET /api/channels - returns channels for a server 
+* POST /api/channels - creates a channel 
 * PATCH /api/channels/:id - edits channel's name
 * DELETE /api/channels/:id - deletes a channel
 
 **messages**
-* GET /api/channels/messages - returns messages for a channel - nest if channels become nested
-* POST /api/channels/messages - posts a message - nest if channels become nested
+* GET /api/messages - returns messages for a channel 
+* POST /api/messages - posts a message
 * PATCH /api/messages/:id - edits a message
 * DELETE /api/messages/:id - deletes a message
 
