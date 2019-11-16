@@ -12,12 +12,12 @@
   * SessionForm
 
 * /channels/@me  
-  * ServerIndex 
-    * ServerIndexItem
   * DirectMessagesIndex -how to break this down
   * FriendIndex
     * FriendIndexItem
 * /channels/:serverId/:channelId
+  * ServerIndex 
+    * ServerIndexItem
   * ChannelIndex
     * ChannelIndexItem
     * MessageIndex
