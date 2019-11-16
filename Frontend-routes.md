@@ -12,7 +12,7 @@
   * SessionForm
 
 * /channels/@me  
-  * DirectMessagesIndex -how to break this down
+  * DirectMessagesIndex 
   * FriendIndex
     * FriendIndexItem
 * /channels/:serverId/:channelId
