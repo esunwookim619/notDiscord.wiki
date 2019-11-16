@@ -11,12 +11,12 @@
 * /signup
   * SessionForm
 
-/channels/@me - shows friends, and direct messages - is ServerIndex permanently active? (put in every url?)
-
-* /channels/@me/:userId    - discord shows/channels/... when clicking on a server
-  * ServerIndex - clicking on a server adds two ID's
+* /channels/@me  
+  * ServerIndex 
     * ServerIndexItem
   * DirectMessagesIndex -how to break this down
+  * FriendIndex
+    * FriendIndexItem
 * /channels/:serverId/:channelId
   * ChannelIndex
     * ChannelIndexItem
